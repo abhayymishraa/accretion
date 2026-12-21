@@ -1,13 +1,13 @@
 {
   "repository": "vercel-labs/skills",
-  "commit": "5a6667828c196eb777dd1dc55189464b6f08a333",
+  "commit": "fbf1a44bbc4ba991ba6efdba08580f82dbbb8c75",
   "files": {
     "find-skills/LICENSE": "661142e53c313d2bb5e1b055f5c0a39001450ff1b5e27b89dc4bc7de9a6352ca",
-    "find-skills/SKILL.md": "c00eeea0e13e74fe4a9d84ba0a8542205a1b736d65f13134fe1a6647eb14976f"
+    "find-skills/SKILL.md": "d542de73019c0b1158bd8e16318ec9085bd8a76489cbe2e1516e097a0f72041b"
   },
   "upstream_git_blobs": {
     "find-skills/LICENSE": "eabe3008f6c0275929faa8b07d406e82717648cc",
-    "find-skills/SKILL.md": "a41bdd074bb587afd861332cf2f473f3154de4d7"
+    "find-skills/SKILL.md": "60dbb0aff788edc3a88daf2c6a4773c224b52279"
   },
   "upstream_prefix": "skills/"
 }
